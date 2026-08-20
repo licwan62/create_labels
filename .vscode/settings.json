@@ -1,0 +1,5 @@
+{
+    "powerquery.client.additionalSymbolsDirectories": [
+        "d:/Licheng/Workflow/create_labels/.vscode/excel-pq-symbols"
+    ]
+}

@@ -1,0 +1,57 @@
+extract:
+  fnsku_regex: "^[A-Z0-9]{10}$"
+  # Optional last-resort source crop, in millimetres: [x0, y0, x1, y1]
+  barcode_fallback_crop_mm: null
+
+output:
+  page_size_mode: fixed
+  width_mm: 70
+  height_mm: 25
+  padding_mm: 5
+  duplicate_filename_strategy: append_fnsku
+
+layout:
+  barcode:
+    x0_mm: 0.5
+    y0_mm: 0.65
+    x1_mm: 70.0
+    y1_mm: 8.7
+    keep_horizontal_ratio: true
+    allow_vertical_scale: true
+
+  fnsku:
+    x_mm: 35.35
+    baseline_y_mm: 13.04
+    anchor: center
+    font: helv
+    font_size_pt: 10
+
+  mid:
+    x_mm: 35.0
+    baseline_y_mm: 16.20
+    anchor: center
+    font: helv
+    font_size_pt: 5.5
+
+  left:
+    x_mm: 5.92
+    baseline_y_mm: 20.55
+    anchor: left
+    font: helv
+    font_size_pt: 9
+
+  right:
+    x_mm: 63.80
+    baseline_y_mm: 20.55
+    anchor: right
+    font: helv
+    font_size_pt: 9
+
+fonts:
+  default:
+    name: helv
+    file: null
+
+reports:
+  manifest: true
+  errors: true
